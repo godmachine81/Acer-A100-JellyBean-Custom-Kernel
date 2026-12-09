@@ -52,4 +52,11 @@ http://ck.kolivas.org/ - Con Kolivas - Very appreciated set of patches for mainl
 http://pf.natalenko.name/ - PF Kernel - A great mainline patch set including CK sources
 ... All other unmentioned sources, we greatly appreciate everything the same as above!!
 
-Thanks to all who test and participate in bug testing with this kernel!! 
+Thanks to all who test and participate in bug testing with this kernel!!
+
+## License & Attribution
+
+Developed and maintained by **Ricky Lance Poore** (TekPro@duck.com) as an open-source personal project shared freely with the community.
+
+- **Free to Use & Redistribute:** You are welcome to use, modify, and redistribute this software for personal or commercial purposes under the terms of the accompanying `LICENSE` file.
+- **Commercial Credit Courtesy:** If you incorporate this project into a commercial product or paid service, please include visible attribution crediting **Ricky Lance Poore** in your documentation, about page, or release notes.
